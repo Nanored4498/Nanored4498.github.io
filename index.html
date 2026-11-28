@@ -3,13 +3,34 @@ layout: default
 title: Yoann Coudert--Osmont
 ---
 
-<img
-  src="/assets/images/photo.webp"
-  style="float: left; max-width: 200px; margin-right: 1em; margin-bottom: 0.5em; margin-top: 0.5em; border-radius: 50%;"
->
-<div>
+<style>
+	.links {
+		display: flex;
+		gap: 1.5em;
+		justify-content: center;
+		margin-top: -0.5em;
+		font-size: 1.3em;
+	}
+
+	@media (max-width: 22em) {
+		h1 {
+			font-size: 1.5em;
+		}
+	
+		.links {
+			gap: 1em;
+			font-size: 1.2em;
+		}
+	}
+</style>
+
+<div style="text-align: center;">
+	<img
+		src="/assets/images/photo.webp"
+		style="max-width: min(200px, 60%); border-radius: 50%;"
+	>
 	<h1>Yoann COUDERT--OSMONT</h1>
-	<div style="font-size: 1.3em; display: flex; gap: 1.5em; justify-content: center; margin-top: -.5em;">
+	<div class="links">
 		<a href="mailto:pro@ycoudert.fr">
 			<i class="fas fa-envelope" aria-hidden="true"></i>
 			pro@ycoudert.fr
